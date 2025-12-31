@@ -1,0 +1,15 @@
+/* GLOBAL RESET — DO NOT STYLE BACKGROUND HERE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f1f5f9; /* neutral light gray */
+}
+
+#root {
+  min-height: 100vh;
+}
